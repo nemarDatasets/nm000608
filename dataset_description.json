@@ -1,0 +1,38 @@
+{
+  "Name": "Kang2018-grasp-ECoG: 19-channel subdural ECoG (M1 + DLPFC) and surface EMG during self-paced hand grasping (one epilepsy patient, PLOS ONE S1 Data)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Byeong Keun Kang",
+    "June Sic Kim",
+    "Seokyun Ryun",
+    "Chun Kee Chung"
+  ],
+  "HowToAcknowledge": "Cite Kang BK, Kim JS, Ryun S, Chung CK (2018) Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLoS ONE 13(1): e0191480, and the figshare S1 Data record doi:10.6084/m9.figshare.5819985.v1.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0191480"
+  ],
+  "EthicsApprovals": [
+    "Institutional Review Board of Seoul National University Hospital (H-0912-067-304); written informed consent (Kang et al. 2018)."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.5819985.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.5819985.v1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "harness/insp104/convert104.py",
+      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a private NEMAR copy by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+    }
+  ],
+  "Keywords": [
+    "electrocorticography",
+    "motor",
+    "grasp",
+    "BMI",
+    "EMG"
+  ]
+}

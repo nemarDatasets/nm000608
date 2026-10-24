@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "single patient whose data are in S1 Data (the paper reports 3 epilepsy patients; S1 Data holds one 19-channel session)"
+  }
+}

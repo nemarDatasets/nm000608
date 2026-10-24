@@ -1,0 +1,197 @@
+{
+ "url": "https://api.figshare.com/v2/articles/5819985",
+ "status": 200,
+ "json": {
+  "files": [
+   {
+    "id": 10298340,
+    "name": "S1 Fig.tif",
+    "size": 3765176,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/10298340",
+    "supplied_md5": "aadd09780f2ab7c821b6671a1fcb35b1",
+    "computed_md5": "aadd09780f2ab7c821b6671a1fcb35b1",
+    "mimetype": "image/tiff"
+   },
+   {
+    "id": 10298361,
+    "name": "S1 Data.mat",
+    "size": 40791966,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/10298361",
+    "supplied_md5": "0b652ad1a8272ea39caaf09189fd0aee",
+    "computed_md5": "0b652ad1a8272ea39caaf09189fd0aee",
+    "mimetype": "application/octet-stream"
+   }
+  ],
+  "folder_structure": {},
+  "authors": [
+   {
+    "id": 4794798,
+    "full_name": "Byeong Keun Kang",
+    "first_name": "Byeong Keun",
+    "last_name": "Kang",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   },
+   {
+    "id": 344217,
+    "full_name": "June Sic Kim",
+    "first_name": "June",
+    "last_name": "Sic Kim",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   },
+   {
+    "id": 4794801,
+    "full_name": "Seokyun Ryun",
+    "first_name": "Seokyun",
+    "last_name": "Ryun",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   },
+   {
+    "id": 344221,
+    "full_name": "Chun Kee Chung",
+    "first_name": "Chun",
+    "last_name": "Kee Chung",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985",
+  "download_disabled": false,
+  "description": "<div><p>Most brain-machine interface (BMI) studies have focused only on the active state of which a BMI user performs specific movement tasks. Therefore, models developed for predicting movements were optimized only for the active state. The models may not be suitable in the idle state during resting. This potential maladaptation could lead to a sudden accident or unintended movement resulting from prediction error. Prediction of movement intention is important to develop a more efficient and reasonable BMI system which could be selectively operated depending on the user\u2019s intention. Physical movement is performed through the serial change of brain states: idle, planning, execution, and recovery. The motor networks in the primary motor cortex and the dorsolateral prefrontal cortex are involved in these movement states. Neuronal communication differs between the states. Therefore, connectivity may change depending on the states. In this study, we investigated the temporal dynamics of connectivity in dorsolateral prefrontal cortex and primary motor cortex to predict movement intention. Movement intention was successfully predicted by connectivity dynamics which may reflect changes in movement states. Furthermore, dorsolateral prefrontal cortex is crucial in predicting movement intention to which primary motor cortex contributes. These results suggest that brain connectivity is an excellent approach in predicting movement intention.</p></div>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 44557142,
+  "created_date": "2018-01-01T18:40:35Z",
+  "modified_date": "2023-06-01T10:08:08Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+   "value": 1,
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+   "BMI",
+   "movement intention",
+   "dorsolateral prefrontal cortex",
+   "connectivity",
+   "movement states",
+   "motor cortex"
+  ],
+  "keywords": [
+   "BMI",
+   "movement intention",
+   "dorsolateral prefrontal cortex",
+   "connectivity",
+   "movement states",
+   "motor cortex"
+  ],
+  "categories": [
+   {
+    "id": 146,
+    "title": "Space Science",
+    "parent_id": 43,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 15,
+    "title": "Neuroscience",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 21,
+    "title": "Biotechnology",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 45,
+    "title": "Sociology",
+    "parent_id": 26,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 734,
+    "title": "Biological Sciences not elsewhere classified",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 122,
+    "title": "Mental Health",
+    "parent_id": 18,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   }
+  ],
+  "references": [
+   "https://doi.org/10.1371/journal.pone.0191480"
+  ],
+  "has_linked_file": false,
+  "citation": "Kang, Byeong Keun; Sic Kim, June; Ryun, Seokyun; Kee Chung, Chun (2018). Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLOS ONE. Dataset. https://doi.org/10.1371/journal.pone.0191480",
+  "related_materials": [
+   {
+    "id": 17752424,
+    "identifier": "10.1371/journal.pone.0191480",
+    "title": "Prediction of movement intention using connectivity within motor-related network: An electrocorticography study",
+    "relation": "IsSupplementTo",
+    "identifier_type": "DOI",
+    "is_linkout": true,
+    "link": "https://doi.org/10.1371/journal.pone.0191480"
+   }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 5819985,
+  "title": "Prediction of movement intention using connectivity within motor-related network: An electrocorticography study",
+  "doi": "10.1371/journal.pone.0191480",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/5819985",
+  "published_date": "2018-01-01T18:40:24Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-plos-725668748/10298340/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 107,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/5819985",
+  "url_public_api": "https://api.figshare.com/v2/articles/5819985",
+  "url_private_html": "https://figshare.com/account/articles/5819985",
+  "url_public_html": "https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985",
+  "timeline": {
+   "posted": "2018-01-01T18:40:24",
+   "firstOnline": "2018-01-01"
+  },
+  "resource_title": "Prediction of movement intention using connectivity within motor-related network: An electrocorticography study",
+  "resource_doi": "10.1371/journal.pone.0191480"
+ },
+ "text": null
+}

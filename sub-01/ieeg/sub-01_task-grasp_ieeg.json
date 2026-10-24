@@ -1,0 +1,34 @@
+{
+  "TaskName": "grasp",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "CAR": {
+      "Description": "common average reference"
+    },
+    "FIR": {
+      "LowCutoff": 1,
+      "HighCutoff": 300,
+      "Description": "two-way least-squares FIR, 1-300 Hz, plus 60 Hz notch (Kang et al. 2018, Methods); whether S1 Data is before or after this step is not stated"
+    }
+  },
+  "iEEGReference": "common average (CAR) over all recorded channels after acquisition referenced to cheekbone electrodes (Kang et al. 2018, Methods)",
+  "RecordingDuration": 270.8,
+  "RecordingType": "continuous",
+  "Manufacturer": "Compumedics Neuroscan",
+  "ECOGChannelCount": 19,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "SynAmps2 (128 channels)",
+  "InstitutionName": "Seoul National University Hospital",
+  "TaskDescription": "Self-paced repeated grasp and release of the hand contralateral to the implant, grasp-to-grasp interval at least 5 s, gaze on a fixation cross, one 5-min session (Kang et al. 2018).",
+  "ElectricalStimulation": false,
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "subdural grid/strip (Ad-tech, 4 mm discs, 10 mm spacing); only 19 contacts over M1 and DLPFC released"
+}

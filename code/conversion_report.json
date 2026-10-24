@@ -1,0 +1,27 @@
+{
+  "slug": "figshare_5819985",
+  "n_runs": 1,
+  "hours": 0.07522222222222223,
+  "n_subjects": 1,
+  "roundtrip_all_ok": true,
+  "runs": [
+    {
+      "sub": "01",
+      "ses": null,
+      "task": "grasp",
+      "run": null,
+      "file": "sub-01/ieeg/sub-01_task-grasp_ieeg.vhdr",
+      "n_channels": 20,
+      "n_samples": 270800,
+      "sfreq": 1000.0,
+      "duration_s": 270.8,
+      "types": {
+        "ECOG": 19,
+        "EMG": 1
+      },
+      "roundtrip_max_rel_err": 4.037877522444729e-08,
+      "roundtrip_ok": true,
+      "std_uv_median": 44.70624763500703
+    }
+  ]
+}

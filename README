@@ -1,0 +1,23 @@
+# Kang et al. 2018 PLOS ONE S1 Data: subdural ECoG and EMG during self-paced hand grasping
+
+Source: figshare doi:10.6084/m9.figshare.5819985.v1 (S1 Data.mat, CC BY 4.0), supporting information of Kang BK, Kim JS,
+Ryun S, Chung CK. Prediction of movement intention using connectivity within motor-related network: An electrocorticography
+study. PLoS ONE 2018;13(1):e0191480.
+
+The .mat holds one struct DATA: `data` 19 x 270,800 ECoG (channels 1-10 primary motor cortex, 11-19 dorsolateral prefrontal
+cortex), `sEMG` 270,800 surface EMG, both sampled at 1000 Hz (description cell in the file). Duration 270.8 s. The paper
+recorded three epilepsy patients at Seoul National University Hospital with a Neuroscan SynAmps2 at 1000 Hz, reference on the
+cheekbones, then applied a common average reference, a 1-300 Hz FIR filter and a 60 Hz notch; the release does not say which
+patient this is or whether those steps were applied (amplitudes are consistent with microvolts, written as µV).
+
+Conversion: one BrainVision run, IEEE float32, values unchanged except the float64 -> float32 cast (MNE read-back checked).
+No events are released (the paper derives active/idle states from the EMG channel). No coordinates are released.
+
+## Private NEMAR copy
+Private NEMAR copy of figshare record 5819985 (doi:10.6084/m9.figshare.5819985.v1, PLOS ONE S1 Data): https://doi.org/10.6084/m9.figshare.5819985.v1. Do not publish.
+Licence: CC BY 4.0 (as stated on the figshare record).
+Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://doi.org/10.6084/m9.figshare.5819985.v1).
