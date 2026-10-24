@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Byeong Keun Kang": {},
+    "June Sic Kim": {
+      "orcid": "0000-0002-9659-4944"
+    },
+    "Seokyun Ryun": {},
+    "Chun Kee Chung": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5819985.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0191480",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000608",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000608",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Kang2018-grasp-ECoG: 19-channel subdural ECoG (M1 + DLPFC) and surface EMG during self-paced hand grasping (one epilepsy patient, PLOS ONE S1 Data)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "20.66 MB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Subdural electrocorticography (19 channels over primary motor cortex and dorsolateral prefrontal cortex) recorded simultaneously with surface EMG during self-paced hand grasping in one epilepsy patient. The data are the supporting information (S1 Data) of a study on predicting movement intention from connectivity within the motor-related network. Recordings are 270.8 s long, sampled at 1000 Hz, and converted to BIDS in BrainVision format.",
+  "methods_description": "In the source study, ECoG was recorded from epilepsy patients at Seoul National University Hospital with a Neuroscan SynAmps2 at 1000 Hz, referenced to the cheekbones. The original paper applied a common average reference, a 1-300 Hz FIR filter and a 60 Hz notch filter. The release does not state whether these steps were applied. Surface EMG was recorded alongside the ECoG.",
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "hand grasping"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "movement intention"
+    },
+    {
+      "term": "brain-machine interface"
+    }
+  ],
+  "source_hash": "83a80b4f4b3492d6f8565708122569511272767076fea7bedf248d980f3b086b"
+}
