@@ -31,7 +31,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Kang2018-grasp-ECoG: 19-channel subdural ECoG (M1 + DLPFC) and surface EMG during self-paced hand grasping (one epilepsy patient, PLOS ONE S1 Data)",
+  "title": "Subdural electrocorticography and surface EMG during self-paced hand grasping",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
