@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Subdural electrocorticography and surface EMG during self-paced hand grasping",
+  "description": "Subdural electrocorticography (ECoG) and surface EMG recorded at 1000 Hz during self-paced hand grasping in an epilepsy patient. The recording has 19 ECoG channels over primary motor cortex and dorsolateral prefrontal cortex, plus one surface EMG channel, and lasts 270.8 s. It is the S1 Data supplement to a study of movement intention prediction using connectivity within the motor-related network.",
+  "methods_description": "The source paper recorded three epilepsy patients at Seoul National University Hospital with a Neuroscan SynAmps2 at 1000 Hz, with the reference on the cheekbones. The paper then applied a common average reference, a 1-300 Hz FIR filter and a 60 Hz notch filter. This release holds one recording, converted to BrainVision float32 format. No events or electrode coordinates are released.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Byeong Keun Kang": {},
     "June Sic Kim": {
@@ -9,6 +14,30 @@
     "Seokyun Ryun": {},
     "Chun Kee Chung": {}
   },
+  "keywords": [
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "hand grasping"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "brain-machine interface"
+    },
+    {
+      "term": "movement intention"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5819985.v1",
@@ -31,53 +60,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Subdural electrocorticography and surface EMG during self-paced hand grasping",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "20.66 MB (3 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Subdural electrocorticography (19 channels over primary motor cortex and dorsolateral prefrontal cortex) recorded simultaneously with surface EMG during self-paced hand grasping in one epilepsy patient. The data are the supporting information (S1 Data) of a study on predicting movement intention from connectivity within the motor-related network. Recordings are 270.8 s long, sampled at 1000 Hz, and converted to BIDS in BrainVision format.",
-  "methods_description": "In the source study, ECoG was recorded from epilepsy patients at Seoul National University Hospital with a Neuroscan SynAmps2 at 1000 Hz, referenced to the cheekbones. The original paper applied a common average reference, a 1-300 Hz FIR filter and a 60 Hz notch filter. The release does not state whether these steps were applied. Surface EMG was recorded alongside the ECoG.",
-  "keywords": [
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "hand grasping"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "movement intention"
-    },
-    {
-      "term": "brain-machine interface"
-    }
-  ],
-  "source_hash": "83a80b4f4b3492d6f8565708122569511272767076fea7bedf248d980f3b086b"
+  "source_hash": "14670fda0456e2e656d853dabf681f5f4c7c2eef10a276c526d9826c22455797"
 }
