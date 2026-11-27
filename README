@@ -13,11 +13,10 @@ patient this is or whether those steps were applied (amplitudes are consistent w
 Conversion: one BrainVision run, IEEE float32, values unchanged except the float64 -> float32 cast (MNE read-back checked).
 No events are released (the paper derives active/idle states from the EMG channel). No coordinates are released.
 
-## Private NEMAR copy
-Private NEMAR copy of figshare record 5819985 (doi:10.6084/m9.figshare.5819985.v1, PLOS ONE S1 Data): https://doi.org/10.6084/m9.figshare.5819985.v1. Do not publish.
+## Source and provenance
+NEMAR BIDS release of figshare record 5819985 (doi:10.6084/m9.figshare.5819985.v1, PLOS ONE S1 Data): https://doi.org/10.6084/m9.figshare.5819985.v1.
 Licence: CC BY 4.0 (as stated on the figshare record).
 Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 
 ## Who may use the data
-Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://doi.org/10.6084/m9.figshare.5819985.v1).
