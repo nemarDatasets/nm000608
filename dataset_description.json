@@ -9,7 +9,7 @@
     "Seokyun Ryun",
     "Chun Kee Chung"
   ],
-  "HowToAcknowledge": "Cite Kang BK, Kim JS, Ryun S, Chung CK (2018) Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLoS ONE 13(1): e0191480, and the figshare S1 Data record doi:10.6084/m9.figshare.5819985.v1.",
+  "HowToAcknowledge": "Cite Kang BK, Kim JS, Ryun S, Chung CK (2018) Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLoS ONE 13(1): e0191480, and the figshare S1 Data record PLOS Figshare record 5819985 version 1 (S1 Data, file 10298361).",
   "ReferencesAndLinks": [
     "https://doi.org/10.1371/journal.pone.0191480"
   ],
@@ -18,8 +18,8 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.5819985.v1",
-      "URL": "https://doi.org/10.6084/m9.figshare.5819985.v1"
+      "URL": "https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985",
+      "Version": "1"
     }
   ],
   "GeneratedBy": [
@@ -35,5 +35,5 @@
     "BMI",
     "EMG"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

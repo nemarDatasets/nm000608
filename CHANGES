@@ -1,2 +1,7 @@
+1.0.2 2026-11-30
+  - README and dataset_description.json: replaced the unregistered the unregistered figshare DOI link with the exact PLOS Figshare provenance (record 5819985, version 1, S1 Data.mat file 10298361; record DOI 10.1371/journal.pone.0191480; CC-BY-4.0).
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.

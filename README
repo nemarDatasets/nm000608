@@ -1,6 +1,6 @@
-# Kang et al. 2018 PLOS ONE S1 Data: subdural ECoG and EMG during self-paced hand grasping
+# Subdural electrocorticography and surface EMG during self-paced hand grasping
 
-Source: figshare doi:10.6084/m9.figshare.5819985.v1 (S1 Data.mat, CC BY 4.0), supporting information of Kang BK, Kim JS,
+Source: PLOS Figshare record 5819985, version 1, file S1 Data.mat (file 10298361; CC BY 4.0; the record identifies itself by the PLOS article DOI 10.1371/journal.pone.0191480), supporting information of Kang BK, Kim JS,
 Ryun S, Chung CK. Prediction of movement intention using connectivity within motor-related network: An electrocorticography
 study. PLoS ONE 2018;13(1):e0191480.
 
@@ -14,9 +14,9 @@ Conversion: one BrainVision run, IEEE float32, values unchanged except the float
 No events are released (the paper derives active/idle states from the EMG channel). No coordinates are released.
 
 ## Source and provenance
-NEMAR BIDS release of figshare record 5819985 (doi:10.6084/m9.figshare.5819985.v1, PLOS ONE S1 Data): https://doi.org/10.6084/m9.figshare.5819985.v1.
-Licence: CC BY 4.0 (as stated on the figshare record).
+NEMAR BIDS release of PLOS Figshare record 5819985, version 1 (PLOS ONE S1 Data; file S1 Data.mat, file id 10298361): https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985. The earlier figshare DOI link for this record is not registered and was removed; the record itself carries the article DOI 10.1371/journal.pone.0191480.
+Licence: CC BY 4.0 (as stated on the figshare record; verified through the Figshare API on 2026-11-30).
 Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 
 ## Who may use the data
-(https://doi.org/10.6084/m9.figshare.5819985.v1).
+(PLOS Figshare record 5819985, version 1, file 10298361).
