@@ -2,7 +2,7 @@
 import csv, hashlib, json, os, re
 import numpy as np
 
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
+R = os.environ.get("R", "<workspace>")
 
 
 def wtsv(p, header, rows):

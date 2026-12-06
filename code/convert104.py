@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""inspect104 private BIDS-iEEG conversion drafts (run INSIDE a Voyager Job; NO upload, NO NEMAR).
+"""inspect104 BIDS-iEEG conversion (run INSIDE a Voyager Job; NO upload, NO NEMAR).
 usage: convert104.py <slug>        writes <RUN>/<slug>/bids_draft/ (rebuilt from scratch each run) + conversion_report.json
-Pattern follows harness/d1k011_convert.py: BrainVision IEEE float32 in microvolts via pybv, MNE read-back check per run,
+Pattern follows utilities/d1k011_convert.py: BrainVision IEEE float32 in microvolts via pybv, MNE read-back check per run,
 channels/electrodes(n/a)/coordsystem/scans/participants/README/dataset_description, sourcedata/<repo> record copy, code/ copy.
 Per-dataset facts (sampling rate, units, preprocessing, task) are cited from the source record / paper in each handler."""
 import csv, json, os, shutil, sys
 from collections import Counter
 import numpy as np
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
+R = "<workspace>"
 RUN = os.environ["RUN"]
-sys.path.insert(0, os.path.join(R, "harness"))
+sys.path.insert(0, os.path.join(R, "utilities"))
 from o5c_B_common import wtsv, wjson, wjson_any, dataset_description, bidsignore, ieeg_sidecar  # noqa: E402
 
 SLUG = sys.argv[1]
@@ -83,7 +83,7 @@ def finish(name, authors, licence, doi, url, refs, ack, ethics, readme, particip
     wjson_any(os.path.join(sd, "download_checksums.json"), {k: v for k, v in st["files"].items()})
     dsd = dataset_description(
         name, authors, licence, doi, url, refs, ack, ethics,
-        [{"Name": "harness/insp104/convert104.py", "Description": "inspect104 private conversion draft (BrainVision float32, microvolts)"}],
+        [{"Name": "utilities/insp104/convert104.py", "Description": "inspect104 BIDS conversion (BrainVision float32, microvolts)"}],
         keywords=keywords)
     if doi == "n/a":
         dsd["SourceDatasets"] = [{"URL": url}]
@@ -144,7 +144,7 @@ patient this is or whether those steps were applied (amplitudes are consistent w
 
 Conversion: one BrainVision run, IEEE float32, values unchanged except the float64 -> float32 cast (MNE read-back checked).
 No events are released (the paper derives active/idle states from the EMG channel). No coordinates are released.
-PRIVATE DRAFT (inspect104 lane): not uploaded, not published.
+
 """,
            [{"participant_id": "sub-01", "species": "homo sapiens", "pathology": "epilepsy"}],
            ["electrocorticography", "motor", "grasp", "BMI", "EMG"], "figshare", ["meta/record.json"])
@@ -188,7 +188,7 @@ epileptic activity. Units are not stated (amplitudes consistent with microvolts,
 
 Not converted: Data__EEG_electrode_Oz.mat (60 s scalp EEG of a healthy subject, BioSemi) and Data__simulated_pink_noise.mat
 (simulation), both kept in the source archive only.
-PRIVATE DRAFT (inspect104 lane): not uploaded, not published.
+
 """,
            [{"participant_id": "sub-01", "species": "homo sapiens", "pathology": "epilepsy"}, {"participant_id": "sub-02", "species": "homo sapiens", "pathology": "epilepsy"}],
            ["electrocorticography", "cross-frequency coupling", "mu rhythm", "beta rhythm"], "figshare", ["meta/record.json"])
@@ -305,7 +305,7 @@ EMG-defined movement (`beh`, 1 hand 2 tongue 3 foot, -1 rejected) or audio-defin
 electrodes.tsv: `dp_locs` (interpolated pair locations, space not stated). Not converted: ###_brain.mat (de-faced MRI volume
 and pial surfaces), ###_stim_*_elecs.mat (stimulation mapping results) - kept in the source download only.
 
-PRIVATE DRAFT (inspect104 lane): not uploaded, not published.
+
 """,
            parts, ["stereo-EEG", "motor mapping", "speech", "verb generation", "picture naming"], "osf", ["meta/record.json"])
     shutil.copyfile(doc, os.path.join(OUT, "sourcedata", "osf", os.path.basename(doc)))
@@ -380,7 +380,7 @@ channel type MISC -> SEEG (the source ieeg.json counts all 199 channels as SEEG)
 events.tsv is given for each acq; behavioural events kept in sourcedata/osf/beh/; .ipynb_checkpoints dropped.
 The OSF node has no licence: reuse terms must be confirmed with the authors before any release.
 
-PRIVATE DRAFT (inspect104 lane): not uploaded, not published.
+
 """,
            [{"participant_id": f"sub-{sub}", "species": "homo sapiens"}], ["stereo-EEG", "free recall", "electrical stimulation"], "osf", ["meta/record.json"])
 
@@ -447,7 +447,7 @@ Conversion: Micromed stream -> BrainVision float32 (values unchanged, written as
 SEEG for labels in electrode_locations.csv, MISC for other inputs; marker strings -> events.tsv (onset from the first EEG sample,
 LSL clock). Audio streams are not converted (identifiable voice; kept only in the source XDF).
 
-PRIVATE DRAFT (inspect104 lane): not uploaded, not published.
+
 """,
            parts, ["stereo-EEG", "speech", "grasping", "XDF"], "osf", ["meta/record.json"])
 

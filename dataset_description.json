@@ -9,23 +9,30 @@
     "Seokyun Ryun",
     "Chun Kee Chung"
   ],
-  "HowToAcknowledge": "Cite Kang BK, Kim JS, Ryun S, Chung CK (2018) Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLoS ONE 13(1): e0191480, and the figshare S1 Data record PLOS Figshare record 5819985 version 1 (S1 Data, file 10298361).",
+  "HowToAcknowledge": "Please cite the PLOS ONE S1 Data supplement (https://doi.org/10.1371/journal.pone.0191480.s002; PLOS Figshare item 5819985 version 1, file S1 Data.mat, ID 10298361) and the associated article: Kang, B. K., Kim, J. S., Ryun, S., & Chung, C. K. (2018). Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLOS ONE, 13(1), e0191480 (https://doi.org/10.1371/journal.pone.0191480).",
   "ReferencesAndLinks": [
-    "https://doi.org/10.1371/journal.pone.0191480"
+    "https://doi.org/10.1371/journal.pone.0191480",
+    "https://doi.org/10.1371/journal.pone.0191480.s002",
+    "https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985/1"
   ],
   "EthicsApprovals": [
-    "Institutional Review Board of Seoul National University Hospital (H-0912-067-304); written informed consent (Kang et al. 2018)."
+    "Prior to the study, all subjects submitted written informed consent for participating in the study. This was approved by the Institutional Review Board of the Seoul National University Hospital (IRB number: H-0912-067-304)."
   ],
   "SourceDatasets": [
     {
-      "URL": "https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985",
-      "Version": "1"
+      "DOI": "10.1371/journal.pone.0191480.s002",
+      "URL": "https://doi.org/10.1371/journal.pone.0191480.s002",
+      "Version": "S1 Data.mat"
+    },
+    {
+      "URL": "https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985/1",
+      "Version": "1 (file 10298361, S1 Data.mat, md5 0b652ad1a8272ea39caaf09189fd0aee)"
     }
   ],
   "GeneratedBy": [
     {
-      "Name": "harness/insp104/convert104.py",
-      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a private NEMAR copy by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+      "Name": "convert104.py",
+      "Description": "Conversion of S1 Data.mat (PLOS ONE S1 Data doi:10.1371/journal.pone.0191480.s002 / PLOS Figshare item 5819985 v1 file 10298361) MATLAB struct DATA (19 ECoG channels + 1 surface EMG channel at 1000 Hz) into multiplexed BrainVision IEEE float32 format."
     }
   ],
   "Keywords": [
@@ -35,5 +42,5 @@
     "BMI",
     "EMG"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

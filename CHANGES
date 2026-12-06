@@ -1,3 +1,9 @@
+1.0.3 2026-12-06
+  - Cited the PLOS S1 Data component (doi:10.1371/journal.pone.0191480.s002) and the versioned PLOS Figshare copy (item 5819985 version 1, S1 Data.mat file ID 10298361, md5 0b652ad1a8272ea39caaf09189fd0aee) in dataset_description.json SourceDatasets and README, keeping the article DOI (10.1371/journal.pone.0191480) separate in ReferencesAndLinks.
+  - Documented in README which portion of S1 Data was converted (all 19 ECoG channels M1_01..M1_10, DLPFC_01..DLPFC_09 and 1 contralateral opponens pollicis sEMG channel across all 270,800 samples at 1000 Hz; S1 Fig.tif omitted) and how ECOG and EMG channels are represented in BrainVision float32 and *_channels.tsv.
+  - Updated EthicsApprovals to the verbatim Seoul National University Hospital IRB (H-0912-067-304) and written informed consent statement from Kang et al. (2018, PMC5783365), clearly separated from the CC-BY-4.0 reuse license, added LICENSE, and cleaned internal workspace strings in code/.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-11-30
   - README and dataset_description.json: replaced the unregistered the unregistered figshare DOI link with the exact PLOS Figshare provenance (record 5819985, version 1, S1 Data.mat file 10298361; record DOI 10.1371/journal.pone.0191480; CC-BY-4.0).
   - No data file changed.
