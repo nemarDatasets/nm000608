@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Subdural electrocorticography and surface EMG during self-paced hand grasping",
-  "description": "This dataset contains a single continuous recording of subdural electrocorticography (19 channels over primary motor and dorsolateral prefrontal cortex) and simultaneous surface EMG during self-paced hand grasping, sampled at 1000 Hz for 270.8 s. It is a BIDS conversion of the supporting data from a study of movement intention prediction using connectivity within the motor-related network in epilepsy patients. No events or electrode coordinates are released.",
-  "methods_description": "In the source study, three epilepsy patients were recorded at Seoul National University Hospital with a Neuroscan SynAmps2 at 1000 Hz, with the reference on the cheekbones. The paper applied a common average reference, a 1-300 Hz FIR filter and a 60 Hz notch. The release does not state which patient is included or whether these steps were applied. The data were converted to a single BrainVision run in float32.",
+  "description": "A BIDS-iEEG conversion of the electrophysiological supplement (S1 Data) from Kang et al. (2018), containing 270.8 s of simultaneous subdural electrocorticography (19 channels over primary motor cortex and dorsolateral prefrontal cortex) and surface EMG (1 channel over the opponens pollicis) from one epilepsy patient. The recording was acquired at 1000 Hz during self-paced repeated hand grasping and release. The data support research on movement intention and connectivity within the motor-related network.",
+  "methods_description": "Data were recorded at Seoul National University Hospital with a 128-channel Compumedics Neuroscan SynAmps2 amplifier at 1000 Hz, using subdural platinum Ad-Tech contacts (4 mm diameter, 10 mm spacing). Surface EMG was recorded over the opponens pollicis of the hand contralateral to the implant. The patient performed self-paced hand grasps with at least 5 s between grasps while fixating a cross.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,19 +19,26 @@
       "term": "electrocorticography"
     },
     {
-      "term": "EMG"
+      "term": "iEEG"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "hand grasping"
     },
     {
-      "term": "motor cortex"
-    },
-    {
-      "term": "brain-machine interface"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
       "term": "movement intention"
+    },
+    {
+      "term": "brain-machine interface"
     }
   ],
   "related_identifiers": [
@@ -49,6 +56,11 @@
       "identifier": "https://nemar.org/dataset/nm000608",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0191480.s002",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -69,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b7d242c95b2853879710824d49411a8eec776fc9a6a5f6162cfe276efb33fdd6"
+  "source_hash": "66f8d78d0e6a447f902e7cc3cb6d05e4f3121dcea8c9aad52fecb1896fe7e24a"
 }
