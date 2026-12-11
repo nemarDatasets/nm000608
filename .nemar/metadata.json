@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of movement intention using connectivity within motor-related network: An electrocorticography study",
-  "description": "A BIDS-iEEG conversion of the electrophysiological supplement (S1 Data) from Kang et al. (2018), containing 270.8 s of simultaneous subdural electrocorticography (19 channels over primary motor cortex and dorsolateral prefrontal cortex) and surface EMG (1 channel over the opponens pollicis) from one epilepsy patient. The recording was acquired at 1000 Hz during self-paced repeated hand grasping and release. The data support research on movement intention and connectivity within the motor-related network.",
-  "methods_description": "Data were recorded at Seoul National University Hospital with a 128-channel Compumedics Neuroscan SynAmps2 amplifier at 1000 Hz, using subdural platinum Ad-Tech contacts (4 mm diameter, 10 mm spacing). Surface EMG was recorded over the opponens pollicis of the hand contralateral to the implant. The patient performed self-paced hand grasps with at least 5 s between grasps while fixating a cross.",
+  "description": "A BIDS-iEEG conversion of the electrophysiological supplement (S1 Data.mat) from Kang et al. (2018), containing a 270.8 s subdural electrocorticography recording from one epilepsy patient. The recording has 19 ECoG channels over primary motor cortex and dorsolateral prefrontal cortex, plus one surface EMG channel from the opponens pollicis, sampled at 1000 Hz during self-paced repeated hand grasping. The original study used connectivity within the motor-related network to predict movement intention.",
+  "methods_description": "ECoG was recorded with subdural platinum Ad-Tech grid/strip electrodes (4 mm diameter, 10 mm spacing) at Seoul National University Hospital using a 128-channel Compumedics Neuroscan SynAmps2 amplifier at 1000 Hz. Surface EMG was recorded simultaneously over the opponens pollicis while the participant performed self-paced hand grasp and release, with at least 5 s between grasps, while fixating on a cross.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "hand grasping"
-    },
-    {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
       "term": "movement intention"
+    },
+    {
+      "term": "hand grasp"
     },
     {
       "term": "brain-machine interface"
@@ -82,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "66f8d78d0e6a447f902e7cc3cb6d05e4f3121dcea8c9aad52fecb1896fe7e24a"
+  "source_hash": "ade46b3f5ca9834cf7c2ecb18744fb8d84dde6523d6e19ba99230dd0a1db202b"
 }
