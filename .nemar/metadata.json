@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of movement intention using connectivity within motor-related network: An electrocorticography study",
-  "description": "BIDS-iEEG conversion of the electrophysiological supplement (S1 Data) from Kang et al. (2018), containing a single epilepsy patient's subdural electrocorticography (19 channels over primary motor cortex and dorsolateral prefrontal cortex) and simultaneous surface EMG recorded at 1000 Hz. The recording, 270.8 s long, was acquired during self-paced repeated hand grasp and release. The original study used connectivity within a motor-related network to predict movement intention.",
-  "methods_description": "ECoG was recorded with subdural platinum grid/strip electrodes (Ad-Tech, 4 mm diameter, 10 mm spacing) on a 128-channel Compumedics Neuroscan SynAmps2 amplifier at 1000 Hz. Surface EMG was recorded over the opponens pollicis muscle of the hand contralateral to the implant while the patient performed self-paced hand grasps at least 5 s apart and fixated on a cross. The MATLAB data were converted to BrainVision float32 format.",
+  "description": "BIDS-iEEG conversion of the S1 Data supplement from Kang et al. (2018), containing a single patient's 270.8 s subdural electrocorticography recording (19 channels over primary motor cortex and dorsolateral prefrontal cortex) with simultaneous surface EMG from the opponens pollicis. The patient performed self-paced repeated hand grasping and release. The data support research on predicting movement intention from connectivity within the motor-related network.",
+  "methods_description": "ECoG was recorded at Seoul National University Hospital from subdural platinum electrodes (4 mm diameter, 10 mm spacing) with a 128-channel Compumedics Neuroscan SynAmps2 amplifier at 1000 Hz. Surface EMG was recorded simultaneously over the opponens pollicis muscle while the patient made self-paced hand grasps at least 5 s apart and fixated on a cross. The original MATLAB struct was converted to BrainVision float32 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,9 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Electromyography",
@@ -24,21 +26,21 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
+      "term": "iEEG"
+    },
+    {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
-      "term": "movement intention"
-    },
-    {
       "term": "hand grasp"
     },
     {
-      "term": "brain-machine interface"
+      "term": "movement intention"
     },
     {
-      "term": "iEEG"
+      "term": "brain-machine interface"
     }
   ],
   "related_identifiers": [
@@ -82,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d81047343da079fce2917fd38ee001968c03eb0360ec1009cb28e8847e91b1f1"
+  "source_hash": "3cd7a9cb883fc6e8b54d7692cd3f217025110f24ebe34fa9851368317e2db3bc"
 }
