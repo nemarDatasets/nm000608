@@ -1,4 +1,4 @@
-# Subdural electrocorticography and surface EMG during self-paced hand grasping
+# Prediction of movement intention using connectivity within motor-related network: An electrocorticography study
 
 ## Overview
 
@@ -39,3 +39,12 @@ Distinct from the `CC-BY-4.0` license for data reuse, clinical data collection i
 - Cited both the PLOS `S1 Data` component DOI (`10.1371/journal.pone.0191480.s002`) and the versioned PLOS Figshare record (`5819985` version 1, file `S1 Data.mat` ID `10298361`) in `SourceDatasets` while keeping the journal article DOI (`10.1371/journal.pone.0191480`) separate in `ReferencesAndLinks`.
 - Documented the exact converted contents of `S1 Data.mat` (`DATA.data` 19 ECoG channels + `DATA.sEMG` 1 opponens pollicis surface EMG channel, `270,800` samples at `1000 Hz`, omitting `S1 Fig.tif`) and how the `19` `ECOG` and `1` `EMG` channels are represented in BrainVision and `*_channels.tsv`.
 - Updated `EthicsApprovals` to the verbatim Seoul National University Hospital IRB (`H-0912-067-304`) and written informed consent statement from Kang et al. (2018), clearly separated from the `CC-BY-4.0` terms for data reuse, and added `LICENSE`.
+
+## Quality control (`derivatives/neuralreport/`)
+
+- Sanitized 4-file `derivatives/neuralreport/` summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`): `1 / 1` recording loaded (`20` channels at `1000.0 Hz`, `0.0752` hours, `0` bad channels).
+
+## What changed in version 1.0.4 (2026-12-11)
+
+- Set `dataset_description.json` `Name`, `README` heading, and `.nemar/metadata.json` publication title to the exact PLOS Figshare version 1 record title, `"Prediction of movement intention using connectivity within motor-related network: An electrocorticography study"` (`https://plos.figshare.com/articles/dataset/Prediction_of_movement_intention_using_connectivity_within_motor-related_network_An_electrocorticography_study/5819985/1`), while preserving the ECoG/EMG hand-grasping subset description and exact `S1 Data.mat` version 1 provenance (`10.1371/journal.pone.0191480.s002`, item `5819985` v1, file ID `10298361`).
+- Added 4-file sanitized `derivatives/neuralreport/` quality-control summary and `.gitattributes` non-annex text/HTML rules.

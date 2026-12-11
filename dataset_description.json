@@ -1,5 +1,5 @@
 {
-  "Name": "Subdural electrocorticography and surface EMG during self-paced hand grasping",
+  "Name": "Prediction of movement intention using connectivity within motor-related network: An electrocorticography study",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -42,5 +42,5 @@
     "BMI",
     "EMG"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

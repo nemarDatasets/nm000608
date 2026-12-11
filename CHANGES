@@ -1,3 +1,8 @@
+1.0.4 2026-12-11
+  - Set dataset_description.json Name, README heading, and .nemar/metadata.json title to the exact PLOS Figshare v1 record title ("Prediction of movement intention using connectivity within motor-related network: An electrocorticography study"), retaining the ECoG/EMG hand-grasping subset description and exact S1 Data.mat v1 provenance (10.1371/journal.pone.0191480.s002, item 5819985 version 1, file ID 10298361).
+  - Added 4-file sanitized derivatives/neuralreport/ quality-control summary and .gitattributes non-annex text/HTML rules.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-06
   - Cited the PLOS S1 Data component (doi:10.1371/journal.pone.0191480.s002) and the versioned PLOS Figshare copy (item 5819985 version 1, S1 Data.mat file ID 10298361, md5 0b652ad1a8272ea39caaf09189fd0aee) in dataset_description.json SourceDatasets and README, keeping the article DOI (10.1371/journal.pone.0191480) separate in ReferencesAndLinks.
   - Documented in README which portion of S1 Data was converted (all 19 ECoG channels M1_01..M1_10, DLPFC_01..DLPFC_09 and 1 contralateral opponens pollicis sEMG channel across all 270,800 samples at 1000 Hz; S1 Fig.tif omitted) and how ECOG and EMG channels are represented in BrainVision float32 and *_channels.tsv.
