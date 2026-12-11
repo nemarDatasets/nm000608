@@ -126,13 +126,13 @@ def figshare_5819985():
                   desc="No coordinates released. Channels 1-10 primary motor cortex, 11-19 dorsolateral prefrontal cortex (S1 Data description).")
     wjson(os.path.join(OUT, "participants.json"), {"participant_id": {"Description": "single patient whose data are in S1 Data (the paper reports 3 epilepsy patients; S1 Data holds one 19-channel session)"}})
     finish("Kang2018-grasp-ECoG: 19-channel subdural ECoG (M1 + DLPFC) and surface EMG during self-paced hand grasping (one epilepsy patient, PLOS ONE S1 Data)",
-           ["Byeong Keun Kang", "June Sic Kim", "Seokyun Ryun", "Chun Kee Chung"], "CC-BY-4.0", "10.6084/m9.figshare.5819985.v1",
-           "https://doi.org/10.6084/m9.figshare.5819985.v1", ["https://doi.org/10.1371/journal.pone.0191480"],
-           "Cite Kang BK, Kim JS, Ryun S, Chung CK (2018) Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLoS ONE 13(1): e0191480, and the figshare S1 Data record doi:10.6084/m9.figshare.5819985.v1.",
+           ["Byeong Keun Kang", "June Sic Kim", "Seokyun Ryun", "Chun Kee Chung"], "CC-BY-4.0", "10.1371/journal.pone.0191480.s002",
+           "https://doi.org/10.1371/journal.pone.0191480.s002", ["https://doi.org/10.1371/journal.pone.0191480"],
+           "Cite Kang BK, Kim JS, Ryun S, Chung CK (2018) Prediction of movement intention using connectivity within motor-related network: An electrocorticography study. PLoS ONE 13(1): e0191480, and the PLOS ONE S1 Data supplement doi:10.1371/journal.pone.0191480.s002 (PLOS Figshare item 5819985 v1).",
            ["Institutional Review Board of Seoul National University Hospital (H-0912-067-304); written informed consent (Kang et al. 2018)."],
            f"""# Kang et al. 2018 PLOS ONE S1 Data: subdural ECoG and EMG during self-paced hand grasping
 
-Source: figshare doi:10.6084/m9.figshare.5819985.v1 (S1 Data.mat, CC BY 4.0), supporting information of Kang BK, Kim JS,
+Source: PLOS ONE S1 Data supplement doi:10.1371/journal.pone.0191480.s002 (PLOS Figshare article 5819985 v1, S1 Data.mat, CC BY 4.0), supporting information of Kang BK, Kim JS,
 Ryun S, Chung CK. Prediction of movement intention using connectivity within motor-related network: An electrocorticography
 study. PLoS ONE 2018;13(1):e0191480.
 

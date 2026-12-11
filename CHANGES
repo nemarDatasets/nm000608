@@ -1,3 +1,7 @@
+1.0.5 2026-12-11
+  - Removed the remaining unregistered 10.6084/m9.figshare.5819985.v1 strings in code/convert104.py per review UID 223634, replacing them with the registered publisher S1 Data DOI 10.1371/journal.pone.0191480.s002 while retaining PLOS Figshare article 5819985 version 1, file ID 10298361 (S1 Data.mat), and md5 0b652ad1a8272ea39caaf09189fd0aee as version evidence.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-11
   - Set dataset_description.json Name, README heading, and .nemar/metadata.json title to the exact PLOS Figshare v1 record title ("Prediction of movement intention using connectivity within motor-related network: An electrocorticography study"), retaining the ECoG/EMG hand-grasping subset description and exact S1 Data.mat v1 provenance (10.1371/journal.pone.0191480.s002, item 5819985 version 1, file ID 10298361).
   - Added 4-file sanitized derivatives/neuralreport/ quality-control summary and .gitattributes non-annex text/HTML rules.
